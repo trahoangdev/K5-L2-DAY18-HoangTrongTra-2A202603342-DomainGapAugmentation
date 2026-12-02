@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 Mã số: 2A202603342
-Link fork GitHub: https://github.com/trahoangdev/K5-L2-Lab-Day18-HoangTrongTra-2A202603342-DomainGapAugmentation
+Link fork GitHub: https://github.com/trahoangdev/K5-L2-DAY18-HoangTrongTra-2A202603342-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Kaggle, cấu hình GPU T4 x2. Lệnh lab dùng CUDA:0, một Tesla T4 14.912 MiB. Python 3.13.16, torch 2.11.0+cu130, ultralytics 8.4.214. Các lượt dùng seed 0, protocol 2, imgsz 480 và freeze 10.
 
 ## 1. Dữ liệu và rà nhãn
