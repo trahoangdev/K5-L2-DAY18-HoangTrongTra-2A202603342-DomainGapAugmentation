@@ -1,0 +1,82 @@
+{
+  "name": "mix100_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với mix100, chỉ thêm lật ngang xác suất 0.5 để kiểm tra khả năng khái quát hướng xe và người.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "min_car": 1
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 70,
+  "labels": "e2852487ac18",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 7,
+        "fp": 11,
+        "ap50": 25.7,
+        "recall": 33.3,
+        "precision": 38.9
+      },
+      "car": {
+        "support": 106,
+        "tp": 62,
+        "fp": 19,
+        "ap50": 66.1,
+        "recall": 58.5,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 127,
+        "tp": 69,
+        "fp": 30,
+        "ap50": 45.9,
+        "recall": 54.3,
+        "precision": 69.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 4,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 84.6
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 6,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 88.7
+      }
+    }
+  }
+}

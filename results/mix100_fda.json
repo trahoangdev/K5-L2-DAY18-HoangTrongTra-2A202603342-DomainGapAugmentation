@@ -1,0 +1,84 @@
+{
+  "name": "mix100_fda",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lật ngang giảm AP50 nên quay về mix100, thêm một bản sao FDA cho mỗi synthetic để thử giảm lệch phong cách bằng màu từ real_train.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "min_car": 1
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 68,
+  "labels": "e2852487ac18",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 7,
+        "fp": 7,
+        "ap50": 35.8,
+        "recall": 33.3,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 106,
+        "tp": 59,
+        "fp": 21,
+        "ap50": 61.0,
+        "recall": 55.7,
+        "precision": 73.8
+      },
+      "all": {
+        "support": 127,
+        "tp": 66,
+        "fp": 28,
+        "ap50": 48.4,
+        "recall": 52.0,
+        "precision": 70.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

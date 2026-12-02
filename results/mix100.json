@@ -1,0 +1,80 @@
+{
+  "name": "mix100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giảm synthetic từ 200 xuống 100, giữ bộ lọc và seed để kiểm tra tác động của tỷ lệ miền thật.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "min_car": 1
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 70,
+  "labels": "e2852487ac18",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 6,
+        "fp": 6,
+        "ap50": 34.2,
+        "recall": 28.6,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 106,
+        "tp": 61,
+        "fp": 18,
+        "ap50": 62.0,
+        "recall": 57.5,
+        "precision": 77.2
+      },
+      "all": {
+        "support": 127,
+        "tp": 67,
+        "fp": 24,
+        "ap50": 48.1,
+        "recall": 52.8,
+        "precision": 73.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
