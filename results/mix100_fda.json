@@ -25,7 +25,7 @@
     "augmented": 100
   },
   "device": "0",
-  "train_seconds": 68,
+  "train_seconds": 58,
   "labels": "e2852487ac18",
   "metrics": {
     "test_real": {

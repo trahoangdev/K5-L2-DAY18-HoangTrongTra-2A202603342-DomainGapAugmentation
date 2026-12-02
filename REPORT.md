@@ -21,7 +21,7 @@ Bằng chứng gồm [XML test](results/test_labels.xml), [XML train](results/tr
 
 ## 2. Baseline và domain gap
 
-Hai baseline dùng cùng bộ nhãn đã chốt, seed 0, protocol 2, iterations 400, imgsz 480 và freeze 10. real_only dùng 30 ảnh thật, synth_only dùng đủ 448 ảnh simulator. Hai lượt tắt augmentation. Thời gian train được ghi lần lượt là 113 và 66 giây, chưa gồm toàn bộ thời gian dự đoán và tải tài nguyên. AP50 dưới đây lấy từ scorer của lab.
+Hai baseline dùng cùng bộ nhãn đã chốt, seed 0, protocol 2, iterations 400, imgsz 480 và freeze 10. real_only dùng 30 ảnh thật, synth_only dùng đủ 448 ảnh simulator. Hai lượt tắt augmentation. Thời gian train trong lượt chạy lại được ghi lần lượt là 103 và 58 giây, chưa gồm toàn bộ thời gian dự đoán và tải tài nguyên. AP50 dưới đây lấy từ scorer của lab.
 
 Domain gap (điểm AP50): 64.1
 
@@ -58,6 +58,8 @@ Trong [batch mix200](results/mix200_batch.jpg), ví dụ train-s-03-0015.jpg có
 FDA lấy ảnh tham chiếu từ real_train. Việc thêm bản sao đồng thời làm đổi số lượt ảnh và tỷ lệ ảnh thật trong manifest, vì vậy so sánh cuối chỉ đo tác động của cả pipeline FDA cộng bản sao. Muốn tách riêng tác dụng đổi phong cách cần thêm đối chứng bản sao với cùng số ảnh và không FDA.
 
 ## 4. Kết quả và kết luận
+
+Notebook đã được chạy lại từ đầu sau khi chuẩn hóa URL repo thành K5-L2-DAY18-HoangTrongTra-2A202603342-DomainGapAugmentation. Cả 11 ô mã đều thực thi thành công. Sáu lượt chạy lại khớp toàn bộ metric, cấu hình và hash nhãn e2852487ac18 với bản trước. Đây là bằng chứng tái lập trong cùng môi trường và seed 0.
 
 Bảng dưới lấy trực tiếp từ python scripts/lab.py compare sau khi hoàn tất hai baseline và bốn lượt thử. AP50, recall và precision trên thang 0–100. Cột Bước ghi iterations trong cấu hình, tổng batch thực tế được làm tròn theo epoch.
 
