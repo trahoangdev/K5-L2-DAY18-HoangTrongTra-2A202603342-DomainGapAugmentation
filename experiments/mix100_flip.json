@@ -1,0 +1,15 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "offline": {},
+  "augment": {
+    "fliplr": 0.5
+  },
+  "note": "So với mix100, chỉ thêm lật ngang xác suất 0.5 để kiểm tra khả năng khái quát hướng xe và người.",
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  }
+}

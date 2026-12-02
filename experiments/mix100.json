@@ -1,0 +1,13 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "offline": {},
+  "augment": {},
+  "note": "Giảm synthetic từ 200 xuống 100, giữ bộ lọc và seed để kiểm tra tác động của tỷ lệ miền thật.",
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  }
+}

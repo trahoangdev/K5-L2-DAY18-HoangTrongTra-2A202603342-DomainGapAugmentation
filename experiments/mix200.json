@@ -1,0 +1,13 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "offline": {},
+  "augment": {},
+  "note": "Thêm 200 ảnh CARLA có ít nhất một car để tăng đa dạng xe và người so với real_only.",
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  }
+}

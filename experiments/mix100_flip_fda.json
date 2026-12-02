@@ -1,0 +1,19 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "note": "So với mix100_flip, thêm một bản sao FDA cho mỗi ảnh synthetic, mượn màu từ real_train để thử giảm lệch phong cách.",
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  }
+}
